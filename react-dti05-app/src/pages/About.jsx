@@ -7,7 +7,7 @@ export default function About() {
   return (
     <>
       <Navbar ac={ac}/>
-      About
+      <h1>About</h1>
     </>
   )
 }
